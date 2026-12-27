@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1B3B2B">
+  <title>Hugo Pinta – Portfolio | Kauppatieteet, strateginen rahoitus (LUT)</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Hugo Pinta – kauppatieteiden opiskelija LUT-yliopistossa (strateginen rahoitus), Turku. Portfolio: työkokemus, Orion-osakeanalyysi, projektit ja CV. Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista.">
+  <meta name="author" content="Hugo Pinta">
+  <meta name="keywords" content="Hugo Pinta, Hugo Pinta LUT, Hugo Pinta rahoitus, kauppatieteet, strateginen rahoitus, portfolio, kesäharjoittelu, Turku">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pintahugo.github.io/">
+
+  <!-- Open Graph / Linkkijako -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Hugo Pinta – Portfolio">
+  <meta property="og:title" content="Hugo Pinta – Portfolio | Kauppatieteet, strateginen rahoitus (LUT)">
+  <meta property="og:description" content="Kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista.">
+  <meta property="og:url" content="https://pintahugo.github.io/">
+  <meta property="og:image" content="https://pintahugo.github.io/profile.jpg">
+  <meta property="profile:first_name" content="Hugo">
+  <meta property="profile:last_name" content="Pinta">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hugo Pinta – Portfolio | Kauppatieteet, strateginen rahoitus (LUT)">
+  <meta name="twitter:description" content="Kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa.">
+  <meta name="twitter:image" content="https://pintahugo.github.io/profile.jpg">
+
+  <!-- Schema.org Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hugo Pinta",
+    "givenName": "Hugo",
+    "familyName": "Pinta",
+    "url": "https://pintahugo.github.io/",
+    "image": "https://pintahugo.github.io/profile.jpg",
+    "jobTitle": "Kauppatieteiden opiskelija (Strateginen rahoitus)",
+    "email": "mailto:hugo.pinta@icloud.com",
+    "knowsLanguage": ["fi", "en", "sv", "it"],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "LUT-yliopisto",
+      "alternateName": "Lappeenrannan–Lahden teknillinen yliopisto"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Turku",
+      "addressCountry": "FI"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/hugopinta",
+      "https://github.com/pintahugo"
+    ]
+  }
+  </script>
+
+  <!-- Typografia: Source Serif 4 (otsikot) & Inter (leipäteksti) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== YLÄPALKKI ========== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span>Hugo Pinta</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-tag" data-i18n="nav.portfolio">Portfolio</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Päänavigaatio">
+          <a href="#education" data-i18n="nav.profile">Koulutus</a>
+          <a href="#experience" data-i18n="nav.experience">Kokemus</a>
+          <a href="#projects" data-i18n="nav.projects">Projektit</a>
+          <a href="#background" data-i18n="nav.background">Tausta</a>
+          <a href="#contact" data-i18n="nav.contact">Yhteystiedot</a>
+        </nav>
+
+        <div class="header-controls">
+          <button type="button" class="lang-switch" id="lang-switch" aria-label="Vaihda kieli">
+            <span class="lang-opt active" data-lang="fi">FI</span>
+            <span class="lang-sep">/</span>
+            <span class="lang-opt" data-lang="en">EN</span>
+          </button>
+
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Avaa valikko">
+            <span data-i18n="nav.menu">Valikko</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO / ESITTELY ========== -->
+    <section class="section section-white hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker" data-i18n="hero.kicker">Portfolio · Turku</p>
+          <h1 class="hero-name">Hugo Pinta</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Kauppatieteiden opiskelija (Strateginen rahoitus) | LUT-yliopisto</p>
+          <p class="hero-lead" data-i18n="hero.lead">Tavoitteellinen 3. vuoden kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista. Kokemukseni yrittäjyydestä, myynnistä ja GMP-tuotantoympäristöstä on hionut tarkkuutta, vastuullisuutta ja itsenäistä työotetta.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Ota yhteyttä</a>
+            <a href="cv.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaCv">Lataa CV (PDF)</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <img src="profile.jpg" alt="Hugo Pinta" width="768" height="1024">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== KOULUTUS, OSAAMINEN & KIELITAITO ========== -->
+    <section class="section section-beige" id="education">
+      <div class="container">
+        <h2 class="section-heading" data-i18n="edu.heading">Koulutus &amp; Osaaminen</h2>
+
+        <div class="two-col-grid">
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="edu.schoolLabel">Koulutus</h3>
+            <p class="edu-institution" data-i18n="edu.institution">LUT-yliopisto</p>
+            <p class="edu-full-name" data-i18n="edu.fullName">Lappeenrannan–Lahden teknillinen yliopisto</p>
+            <p class="edu-degree" data-i18n="edu.degree">Kauppatieteet, 3. vsk (2024–2027)</p>
+            <p class="edu-major" data-i18n="edu.major">Pääaine: Strateginen rahoitus</p>
+
+            <h3 class="block-label block-gap" data-i18n="edu.coursesLabel">Keskeisiä kursseja</h3>
+            <ul class="clean-list">
+              <li class="list-row"><span data-i18n="edu.c1">Numerical Programming</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c2">Mikroteoria</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c3">Kansantaloustiede</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c4">Hankintatoimi</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c5">Business Writing</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c6">Tilastollisen tutkimuksen perusteet</span><span class="grade">4/5</span></li>
+            </ul>
+          </div>
+
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="skills.label">Osaaminen</h3>
+            <ul class="clean-list">
+              <li data-i18n="skills.s1">Strateginen rahoitus &amp; DCF</li>
+              <li data-i18n="skills.s2">Tilinpäätösanalyysi &amp; sijoittaminen</li>
+              <li data-i18n="skills.s3">Numeerinen ohjelmointi &amp; AI</li>
+              <li data-i18n="skills.s4">Myynti, asiakaspalvelu &amp; yrittäjyys</li>
+            </ul>
+
+            <h3 class="block-label block-gap" data-i18n="lang.label">Kielitaito</h3>
+            <dl class="kv-list">
+              <div class="kv-row"><dt data-i18n="lang.fi">Suomi</dt><dd data-i18n="lang.fiLevel">Äidinkieli</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.en">Englanti</dt><dd data-i18n="lang.enLevel">Erinomainen</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.sv">Ruotsi</dt><dd data-i18n="lang.svLevel">Hyvä</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.it">Italia</dt><dd data-i18n="lang.itLevel">Alkeet</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TYÖKOKEMUS ========== -->
+    <section class="section section-white" id="experience">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading" data-i18n="exp.heading">Työkokemus</h2>
+          <p class="section-intro" data-i18n="exp.intro">Kokemusta yrittäjyydestä, myynnistä, asiakaspalvelusta ja laatukriittisestä tuotantoympäristöstä.</p>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e1.role">Kevytyrittäjä (ajoneuvonsiirrot)</h3>
+            <p class="exp-date" data-i18n="exp.e1.date">09/2024 – nykyhetki</p>
+            <p class="exp-company">Flovi, Risto Reipas &amp; Bahn Express</p>
+            <p class="exp-desc" data-i18n="exp.e1.desc">Toteuttanut itsenäisesti ~100 ajoneuvonsiirtoa vastaten aikatauluista, ajoneuvojen huolellisesta käsittelystä, laskutuksesta ja asiakasrajapinnasta.</p>
+          </article>
+
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e2.role">Vaatemyyjä</h3>
+            <p class="exp-date">06/2026 – 08/2026</p>
+            <p class="exp-company">Jack &amp; Jones</p>
+            <p class="exp-desc" data-i18n="exp.e2.desc">Aktiivinen myyntityö, asiakkaiden tarpeiden kartoitus ja henkilökohtainen asiakaspalvelu myymäläympäristössä.</p>
+          </article>
+
+          <article class="exp-item">
+            <h3 class="exp-role">Gymhost</h3>
+            <p class="exp-date">03/2025 – 06/2026</p>
+            <p class="exp-company">Fitness24Seven</p>
+            <p class="exp-desc" data-i18n="exp.e3.desc">Asiakaskokemus, jäsenneuvonta sekä kuntosalin päivittäisestä toiminnasta ja yleisestä siisteydestä vastaaminen.</p>
+          </article>
+
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e4.role">Varaston ja punnituksen työntekijä</h3>
+            <p class="exp-date">08/2022 – 12/2023</p>
+            <p class="exp-company">Orion Pharma Oyj</p>
+            <p class="exp-desc" data-i18n="exp.e4.desc">Työskentely tarkkuutta vaativassa lääkealan tuotantoympäristössä GMP-standardien mukaisesti (dokumentointi ja laatukriittiset prosessit).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJEKTIT & TAPAHTUMAT ========== -->
+    <section class="section section-beige" id="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading" data-i18n="projects.heading">Projektit &amp; Tapahtumat</h2>
+          <p class="section-intro" data-i18n="projects.intro">Rahoitusanalyysiä, tiimityötä ja omia ohjelmistoprojekteja.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p1.meta">Rahoitus · Arvonmääritys · 2026</div>
+            <h3 class="project-title" data-i18n="projects.p1.title">Orion Oyj – Tilinpäätös- ja osakeanalyysi 2026</h3>
+            <p class="project-desc" data-i18n="projects.p1.desc">Itsenäinen tilinpäätös- ja DCF-arvonmääritysanalyysi (Excel &amp; raportti, 2023–2026E), jossa yhdistyvät rahoitusmallinnus, herkkyysanalyysi ja käytännön GMP-tuotantotuntemus.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p1.tools">Excel, DCF, Herkkyysanalyysi, Tilinpäätösanalyysi</span></p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p2.meta">Hackathon · Turku</div>
+            <h3 class="project-title" data-i18n="projects.p2.title">Since AI Hackathon – Lindström-haaste</h3>
+            <p class="project-desc" data-i18n="projects.p2.desc">Monialaisessa tiimissä raakadatan jäsentäminen luettavaan ja visuaaliseen muotoon asiakkaan lisäarvon konkretisoimiseksi; toteutimme toimivan tekoälyprototyypin.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p2.tools">Tekoäly, Datan visualisointi, Tiimityö</span></p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p3.meta">Oma projekti · Python</div>
+            <h3 class="project-title">Market Tracker</h3>
+            <p class="project-desc" data-i18n="projects.p3.desc">Python-työkalu osakkeiden kurssien ja valuaatiokertoimien (mm. P/E, osinkotuotto, markkina-arvo) seurantaan sekä markkinakatsausten tuottamiseen.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>Python, yfinance, uv</span></p>
+            <a href="https://github.com/pintahugo/market-tracker" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p4.meta">Oma projekti · Web-sovellus</div>
+            <h3 class="project-title" data-i18n="projects.p4.title">Kalori- ja Makrovahti</h3>
+            <p class="project-desc" data-i18n="projects.p4.desc">Selainpohjainen sovellus ravinnon, painonkehityksen ja salitreenien seurantaan. Tiedot tallentuvat vain käyttäjän omalle laitteelle.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>JavaScript, HTML5, CSS3, PWA</span></p>
+            <a href="https://github.com/pintahugo/Kalorilaskuri" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TAUSTA, URHEILU & VAPAA-AIKA ========== -->
+    <section class="section section-white" id="background">
+      <div class="container">
+        <h2 class="section-heading" data-i18n="bg.heading">Tausta &amp; Vapaa-aika</h2>
+
+        <div class="two-col-grid">
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="bg.sportsLabel">Urheilu</h3>
+            <p class="bg-lead" data-i18n="bg.sportsTitle">Salibandy — SBS Masku / SBS Wirmo</p>
+            <p class="bg-body" data-i18n="bg.sportsDesc">Pitkä joukkueurheilutausta kilpatasolla on kehittänyt pitkäjänteisyyttä, paineensietokykyä sekä tavoitteellista toimintaa osana joukkuetta.</p>
+            <div class="achievement-callout">
+              <span class="achievement-label" data-i18n="bg.achievementsLabel">Saavutukset</span>
+              <p class="achievement-value" data-i18n="bg.achievementsValue">3× SM-hopea (2019, 2022, 2023)</p>
+            </div>
+
+            <h3 class="block-label block-gap" data-i18n="bg.leisureLabel">Harrastukset</h3>
+            <ul class="clean-list">
+              <li data-i18n="bg.l1">Kuntosali</li>
+              <li data-i18n="bg.l2">Osakesijoittaminen</li>
+              <li data-i18n="bg.l3">Sulkapallo</li>
+            </ul>
+          </div>
+
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="bg.militaryLabel">Varusmiespalvelus</h3>
+            <p class="bg-lead" data-i18n="bg.militaryTitle">Asepalvelus (01/2024 – 09/2024)</p>
+            <p class="bg-body" data-i18n="bg.militaryDesc">Suoritettu EA 1- ja EA 2 -ensiapukoulutukset sekä STCW-palokoulutus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== YHTEYSTIEDOT ========== -->
+    <section class="section section-beige" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <h2 class="section-heading" data-i18n="contact.heading">Yhteystiedot</h2>
+            <p class="section-intro" data-i18n="contact.intro">Keskustelen mielelläni kesäharjoittelupaikoista ja yhteistyömahdollisuuksista.</p>
+          </div>
+
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt data-i18n="contact.emailLabel">Sähköposti</dt>
+              <dd><a href="mailto:hugo.pinta@icloud.com" class="text-link">hugo.pinta@icloud.com</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>LinkedIn</dt>
+              <dd><a href="https://www.linkedin.com/in/hugopinta" target="_blank" rel="noopener noreferrer" class="text-link">linkedin.com/in/hugopinta ↗</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link">github.com/pintahugo ↗</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.refsLabel">Suosittelijat</dt>
+              <dd data-i18n="contact.refsValue">Saatavilla pyydettäessä</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ALATUNNISTE ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hugo Pinta</p>
+      <p data-i18n="footer.note">Portfolio · Turku · Kauppatieteet (Strateginen rahoitus)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
